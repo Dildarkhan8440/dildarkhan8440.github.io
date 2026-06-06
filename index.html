@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dildar Khan — Laravel Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Dildar Khan — Laravel Full Stack Developer with 4+ years of experience in PHP, Laravel, Node.js, REST APIs, Finance & Banking systems." />
+  <meta name="keywords" content="Dildar Khan, Software Developer, Laravel, PHP, Node.js, REST API, Jaipur" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dildar Khan — Software Developer" />
+  <meta property="og:description" content="4+ years building scalable web apps with Laravel, Node.js & REST APIs." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='18' font-weight='900' fill='white'>D</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Devicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ==============================
+     LOADER
+     ============================== -->
+<div id="loader">
+  <div class="loader-ring"></div>
+</div>
+
+<!-- ==============================
+     NAVBAR
+     ============================== -->
+<nav class="navbar">
+  <a href="#hero" class="nav-logo">DK</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ==============================
+     HERO
+     ============================== -->
+<section id="hero" class="hero">
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="hero-inner">
+    <!-- Text -->
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Available for Opportunities
+      </div>
+
+      <h1 class="hero-name">
+        Hi, I'm<br>
+        <span>Dildar Khan</span>
+      </h1>
+
+      <p class="hero-title">
+        <strong><span id="typed">Software Developer</span><span style="animation:pulse 1s infinite;color:var(--accent)">|</span></strong>
+      </p>
+
+      <p class="hero-desc">
+        Laravel Full Stack Developer with <strong style="color:var(--text)">4+ years</strong> of hands-on experience building
+        scalable web applications using <strong style="color:var(--accent)">PHP, Laravel, Node.js</strong> and RESTful APIs.
+        Passionate about writing clean, efficient code and delivering high-quality solutions.
+      </p>
+
+      <!-- CTA Buttons Row -->
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          View Projects
+        </a>
+        <a href="assets/Dildar_Khan_CV.pdf" target="_blank" class="btn btn-outline">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Contact Me
+        </a>
+      </div>
+
+      <!-- Social Icons Row -->
+      <div class="hero-socials">
+        <span class="social-label">Find me on:</span>
+        <a href="https://www.linkedin.com/in/dildar-khan-359606145" target="_blank" class="social-icon-btn linkedin" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/Dildarkhan8440" target="_blank" class="social-icon-btn github" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          GitHub
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num" data-target="4" data-suffix="+">0+</div>
+          <div class="stat-label">Years Exp.</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="6" data-suffix="+">0+</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="6" data-suffix="+">0+</div>
+          <div class="stat-label">Technologies</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="4" data-suffix="">0</div>
+          <div class="stat-label">Companies</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Photo -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-ring" style="position:relative;">
+        <!-- Floating badges -->
+        <div class="tech-float tf1">
+          <svg viewBox="0 0 24 24" fill="#f05340"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          Laravel
+        </div>
+        <div class="tech-float tf2">
+          <svg viewBox="0 0 24 24" fill="#68a063"><circle cx="12" cy="12" r="10"/><path fill="#fff" d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.8 7.7l-1.6 7.5c-.1.6-.5.8-.9.5l-2.6-1.9-1.2 1.2c-.1.1-.3.2-.6.2l.2-2.8 5-4.5c.2-.2 0-.3-.3-.1l-6.2 3.9-2.6-.8c-.6-.2-.6-.6.1-.8l10.2-3.9c.5-.2.9.1.5.5z"/></svg>
+          Node.js
+        </div>
+        <div class="tech-float tf3">
+          <svg viewBox="0 0 24 24" fill="#4479A1"><path d="M16.5 3c-1.7 0-3.4.7-4.5 1.9C10.9 3.7 9.2 3 7.5 3 4 3 1 6 1 9.5c0 3.8 3.4 6.9 8.55 11.54L12 23l2.45-1.96C19.6 16.4 23 13.3 23 9.5 23 6 20 3 16.5 3z"/></svg>
+          MySQL
+        </div>
+        <div class="tech-float tf4">
+          <svg viewBox="0 0 24 24" fill="#47A248"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/></svg>
+          MongoDB
+        </div>
+
+        <img src="assets/img/dildar_0.jpg" alt="Dildar Khan" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     ABOUT
+     ============================== -->
+<section id="about" class="about">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">About Me</span>
+      <h2 class="section-title">Who Am <span>I?</span></h2>
+      <p class="section-sub">A passionate backend developer who loves turning ideas into scalable digital products.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm <strong>Dildar Khan</strong>, a Laravel Full Stack Developer based in Rajasthan, India with
+          <strong>4+ years</strong> of professional experience delivering robust web applications
+          across multiple domains — turning complex business requirements into clean, scalable, and maintainable code.
+        </p>
+        <p>
+          My core expertise lies in <strong>PHP, Laravel, Node.js</strong> and building efficient
+          <strong>REST APIs</strong> backed by MySQL and MongoDB. I have worked with fast-paced
+          startups and established companies, taking full ownership of development cycles —
+          from database design and backend logic to API integration and deployment.
+        </p>
+        <p>
+          I enjoy cricket and badminton when I'm not coding — they keep me sharp, focused, and team-oriented,
+          values I bring to every project I work on.
+        </p>
+
+        <div class="about-info">
+          <div class="info-item">
+            <span class="info-label">Full Name</span>
+            <span class="info-value">Dildar Khan</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Location</span>
+            <span class="info-value">Rajasthan, India</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Email</span>
+            <span class="info-value"><a href="mailto:dildarkhan8440@gmail.com">dildarkhan8440@gmail.com</a></span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Phone</span>
+            <span class="info-value"><a href="tel:+918440993553">+91 8440993553</a></span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Experience</span>
+            <span class="info-value">4+ Years</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">LinkedIn</span>
+            <span class="info-value"><a href="https://www.linkedin.com/in/dildar-khan-359606145" target="_blank">dildar-khan</a></span>
+          </div>
+        </div>
+
+        <div style="margin-top:1.8rem; display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="mailto:dildarkhan8440@gmail.com" class="btn btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Get In Touch
+          </a>
+          <a href="assets/Dildar_Khan_CV.pdf" target="_blank" class="btn btn-outline">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <div class="about-cards reveal" style="transition-delay:.15s">
+        <div class="about-card">
+          <div class="ac-icon">💼</div>
+          <div class="ac-text">
+            <strong>4 Companies</strong>
+            <span>Currently at W3Care Technologies, Jaipur</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="ac-icon">🚀</div>
+          <div class="ac-text">
+            <strong>4+ Projects</strong>
+            <span>Marketplace, School ERP, GST, Invoice &amp; Finance/Banking</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="ac-icon">🛠️</div>
+          <div class="ac-text">
+            <strong>Full Backend Stack</strong>
+            <span>PHP · Laravel · Node.js · MySQL · MongoDB</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="ac-icon">🎓</div>
+          <div class="ac-text">
+            <strong>B.Tech — Computer Science</strong>
+            <span>Arya Institute, Jaipur · 2021</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="ac-icon">🌐</div>
+          <div class="ac-text">
+            <strong>REST API Specialist</strong>
+            <span>Designed & integrated multiple production APIs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     SKILLS
+     ============================== -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Technical Skills</span>
+      <h2 class="section-title">My <span>Expertise</span></h2>
+      <p class="section-sub">Technologies I work with day-to-day to build production-grade applications.</p>
+    </div>
+
+    <!-- Icon Grid -->
+    <div class="skill-icons-grid reveal">
+      <div class="sk-icon-card">
+        <i class="devicon-php-plain colored"></i>
+        <span>PHP</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-laravel-original colored"></i>
+        <span>Laravel</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-nodejs-plain colored"></i>
+        <span>Node.js</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-mysql-original colored"></i>
+        <span>MySQL</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-mongodb-plain colored"></i>
+        <span>MongoDB</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-codeigniter-plain colored"></i>
+        <span>CodeIgniter</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-git-plain colored"></i>
+        <span>Git</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-github-original colored"></i>
+        <span>GitHub</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-postman-plain colored"></i>
+        <span>Postman</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-html5-plain colored"></i>
+        <span>HTML 5</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-css3-plain colored"></i>
+        <span>CSS 3</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-javascript-plain colored"></i>
+        <span>JavaScript</span>
+      </div>
+      <div class="sk-icon-card">
+        <img src="assets/img/icons/restapi.png" alt="REST API" style="width:52px;height:52px;border-radius:10px;" />
+        <span>REST API</span>
+      </div>
+      <div class="sk-icon-card">
+        <i class="devicon-linux-plain colored"></i>
+        <span>Linux</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     EXPERIENCE
+     ============================== -->
+<section id="experience" class="experience">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Work History</span>
+      <h2 class="section-title">My <span>Experience</span></h2>
+      <p class="section-sub">4+ years of building real-world products at fast-growing companies.</p>
+    </div>
+
+    <div class="timeline">
+
+      <!-- Job 0 — CURRENT -->
+      <div class="tl-item reveal">
+        <div class="tl-dot-wrap">
+          <div class="tl-dot">🏦</div>
+        </div>
+        <div class="tl-card" style="border-color: var(--primary); box-shadow: var(--shadow);">
+          <div class="tl-date" style="display:flex; align-items:center; gap:8px;">
+            Nov 2024 — Present
+            <span style="background:rgba(6,182,212,.15);border:1px solid rgba(6,182,212,.4);color:var(--accent);padding:2px 10px;border-radius:100px;font-size:.7rem;font-weight:700;letter-spacing:.6px;">CURRENT</span>
+          </div>
+          <div class="tl-role">Laravel Full Stack Developer</div>
+          <div class="tl-company">W3Care Technologies, Jaipur</div>
+          <div class="tl-desc">
+            Currently working on a large-scale <strong style="color:var(--text);">Finance & Banking</strong> project,
+            building and maintaining full-stack features using Laravel. Responsible for developing secure
+            financial modules, banking transaction flows, and RESTful APIs that handle sensitive monetary data.
+            Implementing best practices for authentication, authorization, and data integrity in a highly
+            regulated domain.
+          </div>
+          <div class="tl-tags">
+            <span class="tl-badge">Laravel</span>
+            <span class="tl-badge">Full Stack</span>
+            <span class="tl-badge">Finance & Banking</span>
+            <span class="tl-badge">MySQL</span>
+            <span class="tl-badge">REST API</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 1 -->
+      <div class="tl-item reveal">
+        <div class="tl-dot-wrap">
+          <div class="tl-dot">💼</div>
+        </div>
+        <div class="tl-card">
+          <div class="tl-date">Aug 2022 — Nov 2024</div>
+          <div class="tl-role">Software Developer</div>
+          <div class="tl-company">Xyalgo Technologies, Jaipur</div>
+          <div class="tl-desc">
+            Led backend development of multiple production-grade web applications using
+            <strong style="color:var(--text)">Laravel, Node.js, CodeIgniter, MySQL & MongoDB</strong>.
+            Built and maintained RESTful APIs, designed database schemas for both relational and
+            NoSQL databases. Collaborated closely with frontend teams and clients to deliver
+            scalable, maintainable codebases across diverse project domains.
+          </div>
+          <div class="tl-tags">
+            <span class="tl-badge">Laravel</span>
+            <span class="tl-badge">Node.js</span>
+            <span class="tl-badge">CodeIgniter</span>
+            <span class="tl-badge">MySQL</span>
+            <span class="tl-badge">MongoDB</span>
+            <span class="tl-badge">REST API</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 2 -->
+      <div class="tl-item reveal" style="transition-delay:.1s">
+        <div class="tl-dot-wrap">
+          <div class="tl-dot">⚡</div>
+        </div>
+        <div class="tl-card">
+          <div class="tl-date">Feb 2022 — Aug 2022</div>
+          <div class="tl-role">Junior Software Developer</div>
+          <div class="tl-company">Zucol Group, Jaipur</div>
+          <div class="tl-desc">
+            Developed backend features using PHP and Laravel for content and data management platforms.
+            Integrated third-party APIs, optimized database queries, and contributed to building
+            RESTful endpoints consumed by web and mobile clients.
+          </div>
+          <div class="tl-tags">
+            <span class="tl-badge">PHP</span>
+            <span class="tl-badge">Laravel</span>
+            <span class="tl-badge">Node.js</span>
+            <span class="tl-badge">REST API</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 3 -->
+      <div class="tl-item reveal" style="transition-delay:.2s">
+        <div class="tl-dot-wrap">
+          <div class="tl-dot">🌱</div>
+        </div>
+        <div class="tl-card">
+          <div class="tl-date">Sept 2021 — Feb 2022</div>
+          <div class="tl-role">PHP Developer</div>
+          <div class="tl-company">Volan Software Technologies, Jaipur</div>
+          <div class="tl-desc">
+            Started professional career building PHP-based web applications. Worked on custom CMS modules,
+            client management tools, and backend logic using Core PHP and MySQL. Gained strong foundations
+            in MVC architecture, database design, and server-side scripting.
+          </div>
+          <div class="tl-tags">
+            <span class="tl-badge">Core PHP</span>
+            <span class="tl-badge">MySQL</span>
+            <span class="tl-badge">CodeIgniter</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     PROJECTS
+     ============================== -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">My Work</span>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <p class="section-sub">Real-world applications built and shipped to production.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Project LIVE 1 — Behariji -->
+      <div class="project-card reveal">
+        <div class="proj-icon">🏦</div>
+        <div class="proj-title">Behariji Finserv Portal</div>
+        <div class="proj-tech">Laravel · MySQL · REST API</div>
+        <div class="proj-desc">
+          A full-featured <strong style="color:var(--text)">Micro-Finance Loan Management Admin Panel</strong> for
+          <strong style="color:var(--text)">Behariji Dealers Pvt. Ltd.</strong> — est. 1986, 200+ branches, 15,000+ customers, 50 Cr+ loans disbursed.
+          Handles end-to-end loan approvals &amp; lifecycle management for Personal, Vehicle, Gold, Education, Mortgage &amp; General loans.
+          Features secure OTP-based dealer login, loan application tracking, EMI management, branch-wise reporting,
+          and a comprehensive finance admin panel built with Laravel &amp; MySQL.
+        </div>
+        <div class="proj-footer">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">Laravel</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">MySQL</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">OTP Auth</span>
+          </div>
+          <a href="https://my.beharijifinserv.com/" target="_blank" class="proj-live">
+            <span class="proj-live-dot"></span> Live Site
+          </a>
+        </div>
+      </div>
+
+      <!-- Project LIVE 2 — Campus Nursery -->
+      <div class="project-card reveal" style="transition-delay:.1s">
+        <div class="proj-icon">🏫</div>
+        <div class="proj-title">Campus Nursery School ERP</div>
+        <div class="proj-tech">Laravel · MySQL</div>
+        <div class="proj-desc">
+          A full-featured school management &amp; ERP portal for <strong style="color:var(--text)">Campus Nursery School, Jaipur</strong>
+          (est. 1964, affiliated with University of Rajasthan). Handles online admissions,
+          parent portal login, class management (Play Group to Prep), events, gallery,
+          news, and faculty administration — built with Laravel &amp; MySQL.
+        </div>
+        <div class="proj-footer">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">Laravel</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">MySQL</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">School ERP</span>
+          </div>
+          <a href="https://campusnursery.jupiter.host4india.in/" target="_blank" class="proj-live">
+            <span class="proj-live-dot"></span> Live Site
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card reveal" style="transition-delay:.2s">
+        <div class="proj-icon">🛒</div>
+        <div class="proj-title">Roobeez Market Place</div>
+        <div class="proj-tech">Laravel · MySQL · REST API</div>
+        <div class="proj-desc">
+          A full-featured marketplace platform where farms register as shopkeepers and upload products.
+          Customers register as buyers, browse and purchase products, and shopkeepers handle order fulfilment
+          and delivery. Built with Laravel backend and MySQL, exposing clean RESTful endpoints.
+        </div>
+        <div class="proj-footer">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">Laravel</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">MySQL</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">REST API</span>
+          </div>
+          <span class="proj-private">🔒 Private</span>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card reveal" style="transition-delay:.3s">
+        <div class="proj-icon">🎓</div>
+        <div class="proj-title">Dasya School Management</div>
+        <div class="proj-tech">Node.js · MongoDB · REST API</div>
+        <div class="proj-desc">
+          A comprehensive school management system where schools, students, tutors, and parents register
+          and collaborate. Tutors create live sessions, students join them, and parents/facilitators
+          monitor attendance and progress in real time. Built with Node.js and MongoDB.
+        </div>
+        <div class="proj-footer">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">Node.js</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">MongoDB</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">REST API</span>
+          </div>
+          <a href="https://dasyausa.org/" target="_blank" class="proj-live">
+            <span class="proj-live-dot"></span> Live Site
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card reveal" style="transition-delay:.4s">
+        <div class="proj-icon">📋</div>
+        <div class="proj-title">BTConnect</div>
+        <div class="proj-tech">PHP · MySQL · GST & ITR</div>
+        <div class="proj-desc">
+          A client-facing GST and ITR filing management system built in PHP with MySQL.
+          Allows clients to manage tax filing records, track submission statuses, and store
+          financial documents securely. Streamlines the entire compliance workflow.
+        </div>
+        <div class="proj-footer">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">PHP</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">MySQL</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">GST & ITR</span>
+          </div>
+          <a href="https://www.btconnect.in/" target="_blank" class="proj-live">
+            <span class="proj-live-dot"></span> Live Site
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card reveal" style="transition-delay:.5s">
+        <div class="proj-icon">🧾</div>
+        <div class="proj-title">Invoice Management</div>
+        <div class="proj-tech">CodeIgniter · MySQL</div>
+        <div class="proj-desc">
+          An invoice management product for service-based companies to manage all client invoices
+          in one place. Supports invoice creation, tracking, payment status, and reporting —
+          built using CodeIgniter framework with MySQL database.
+        </div>
+        <div class="proj-footer">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">CodeIgniter</span>
+            <span class="chip" style="font-size:.72rem;padding:4px 10px;">MySQL</span>
+          </div>
+          <span class="proj-private">🔒 Private</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     EDUCATION & CERTIFICATIONS
+     ============================== -->
+<section id="education" class="edu-cert">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Background</span>
+      <h2 class="section-title">Education & <span>Certifications</span></h2>
+    </div>
+
+    <div class="edu-cert-grid">
+      <!-- Education -->
+      <div>
+        <div class="edu-card reveal">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-degree">B.Tech</div>
+          <div class="edu-branch">Computer Science & Engineering</div>
+          <div class="edu-college">Arya Institute of Engineering Technology and Management, Jaipur</div>
+          <span class="edu-year">Aug 2017 — July 2021</span>
+        </div>
+
+        <!-- Hobbies & Languages -->
+        <div class="extras-row reveal" style="transition-delay:.1s">
+          <div class="extra-group">
+            <h4>Hobbies</h4>
+            <div class="extra-chips">
+              <span class="extra-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ff9933" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M3 12h4M17 12h4M12 3v4M12 17v4"/></svg>
+                Cricket
+              </span>
+              <span class="extra-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#138808" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M3 12h4M17 12h4M12 3v4M12 17v4"/></svg>
+                Badminton
+              </span>
+            </div>
+          </div>
+          <div class="extra-group">
+            <h4>Languages</h4>
+            <div class="extra-chips">
+              <span class="extra-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#ff9933" stroke-width="2"/><path d="M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M2 12h20" stroke="#ff9933" stroke-width="1.5"/></svg>
+                Hindi
+              </span>
+              <span class="extra-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#138808" stroke-width="2"/><path d="M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M2 12h20" stroke="#138808" stroke-width="1.5"/></svg>
+                English
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div>
+        <h3 style="font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:700;margin-bottom:1rem;" class="reveal">Certifications</h3>
+        <div class="cert-list">
+          <div class="cert-item reveal" style="transition-delay:.1s">
+            <div class="cert-badge">🏅</div>
+            <div>
+              <div class="cert-name">Web Development</div>
+              <div class="cert-issuer">Udemy — Online Certification</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills summary chips -->
+        <div style="margin-top:2rem;" class="reveal" style="transition-delay:.2s">
+          <h3 style="font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:700;margin-bottom:1rem;">Core Competencies</h3>
+          <div class="tech-chips">
+            <span class="chip"><span class="chip-dot"></span>PHP</span>
+            <span class="chip"><span class="chip-dot"></span>Laravel</span>
+            <span class="chip"><span class="chip-dot"></span>Node.js</span>
+            <span class="chip"><span class="chip-dot"></span>MySQL</span>
+            <span class="chip"><span class="chip-dot"></span>MongoDB</span>
+            <span class="chip"><span class="chip-dot"></span>REST API</span>
+            <span class="chip"><span class="chip-dot"></span>CodeIgniter</span>
+            <span class="chip"><span class="chip-dot"></span>Core PHP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     CONTACT
+     ============================== -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Let's Work <span>Together</span></h2>
+      <p class="section-sub">Have a project in mind? I'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-wrap">
+      <!-- Left: info -->
+      <div>
+        <div class="contact-text reveal">
+          <p>
+            I'm currently open to new opportunities — whether it's a full-time role, freelance project,
+            or a long-term collaboration. Feel free to reach out through any of the channels below.
+          </p>
+        </div>
+
+        <div class="contact-links">
+          <a href="mailto:dildarkhan8440@gmail.com" class="contact-link reveal">
+            <div class="cl-icon">✉️</div>
+            <div class="cl-info">
+              <strong>Email</strong>
+              <span>dildarkhan8440@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+918440993553" class="contact-link reveal" style="transition-delay:.1s">
+            <div class="cl-icon">📞</div>
+            <div class="cl-info">
+              <strong>Phone</strong>
+              <span>+91 8440993553</span>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/dildar-khan-359606145" target="_blank" class="contact-link reveal" style="transition-delay:.2s">
+            <div class="cl-icon">💼</div>
+            <div class="cl-info">
+              <strong>LinkedIn</strong>
+              <span>linkedin.com/in/dildar-khan-359606145</span>
+            </div>
+          </a>
+          <div class="contact-link reveal" style="transition-delay:.3s; cursor:default;">
+            <div class="cl-icon">📍</div>
+            <div class="cl-info">
+              <strong>Location</strong>
+              <span>Rajasthan, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div class="reveal" style="transition-delay:.15s">
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" name="subject" placeholder="Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            Send Message &rarr;
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     FOOTER
+     ============================== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Dildar Khan</div>
+    <div class="footer-socials">
+      <a href="https://www.linkedin.com/in/dildar-khan-359606145" target="_blank" class="social-btn linkedin" title="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/Dildarkhan8440" target="_blank" class="social-btn github" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        GitHub
+      </a>
+    </div>
+    <p class="footer-copy">
+      &copy; 2024 Dildar Khan. All rights reserved. &nbsp;|&nbsp;
+      Crafted with ❤️ &nbsp;|&nbsp;
+      <a href="mailto:dildarkhan8440@gmail.com">dildarkhan8440@gmail.com</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backTop" aria-label="Back to top">
+  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+    <polyline points="18 15 12 9 6 15"/>
+  </svg>
+</button>
+
+<!-- Script -->
+<script src="assets/js/main.js"></script>
+</body>
+</html>
